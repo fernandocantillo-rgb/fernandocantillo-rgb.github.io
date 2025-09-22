@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Computo 24/7</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="opaco"></div> 
+        <h1 class="logo">Soporte Técnico</h1>
+    <nav class="nav-bottom">
+      <ul class="nav-list">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#about">Servicio</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <h2>Bienvenido a nuestro soporte técnico</h2>
+      <p>Ofrecemos soluciones rápidas y efectivas para cualquier problema relacionado con tu computadora o portátil. Desde reparaciones básicas hasta configuraciones avanzadas, estamos listos para ayudarte.</p>
+    </section>
+
+    <section id="servicios" class="container servicios">
+      <h3>Nuestros Servicios</h3>
+      <div class="cards">
+        <div class="card">
+
+          <h4>Reparación de PC</h4>
+          <p>Solucionamos fallas de hardware como discos duros, memorias RAM, fuentes de poder y pantallas. También reparamos problemas de software como virus, lentitud del sistema y errores de arranque.</p>
+        </div>
+        <div class="card">
+          <h4>Instalación de Software</h4>
+          <p>Instalamos y configuramos sistemas operativos como Windows o Linux, así como programas de ofimática, diseño y herramientas de productividad. Garantizamos que todo quede actualizado y optimizado.</p>
+        </div>
+        <div class="card">
+          <h4>Asesoría Técnica</h4>
+          <p>Te asesoramos en la compra de nuevos equipos, actualización de componentes y mejoras de rendimiento. También orientamos sobre seguridad digital y buenas prácticas de uso.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="info-extra" class="container extra">
+      <h3>Más Información</h3>
+      <p>En nuestro centro de soporte creemos que la tecnología debe facilitar tu vida, no complicarla. Por eso, además de reparar y configurar, te damos consejos para prolongar la vida útil de tus equipos y proteger tu información.</p>
+      
+    </section>
+
+    <section id="contacto" class="container contacto">
+      <h3>Contáctanos</h3>
+      <p>Correo: <a href="mailto:soporte@tecnico.com">soporte@tecnico.com</a></p>
+      <p>Teléfono: <a href="tel:+573156588861">+57 315 658 8861</a></p>
+      
+    </section>
+  </main>
+
+  <footer class="site-footer">
+  <p>© <span id="year"></span> Soporte Técnico en Computación</p>
+</footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

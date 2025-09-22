@@ -1,0 +1,130 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+--bg: #f4f8fb;
+--card: #ffffff;
+--accent: #168abf;
+--text: #222; 
+--gap: 1rem;
+--radius: 10px;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--bg);
+}
+
+.site-header {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center ;
+  text-align: center;
+  padding: 1rem;
+  background-image:url("/Imagenes/Captura\ de\ pantalla\ 2025-09-21\ 194723.png");
+  background-attachment: fixed ;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+}
+.opaco{
+    height:100%;
+    width: 100%;
+    background-color: #0008;
+}
+.logo {
+
+  font-size: 3rem;
+    color: #f4f8fb; 
+  margin-top: 3.5rem;
+  margin-left: 15px;
+}
+
+
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  padding: 1.5rem 1rem;
+  border-radius: 6px;
+  margin: 2.5px;
+}
+
+.nav-list a {
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.3rem;
+  color: white;
+}
+
+.nav-list a:hover {
+  color: var(--accent);
+}
+
+.hero {
+  margin: 2rem auto;
+  padding: 2rem;
+  max-width: 800px;
+  text-align: center;
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.servicios {
+  margin: 2rem auto;
+  max-width: 1000px;
+   text-align: center;
+  margin-bottom: 1rem;
+}
+
+
+.cards {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  flex: 1 1 250px;
+  background: var(--card);
+  padding: 1rem;
+  border-radius: var(--radius);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  text-align: center;
+}
+
+.extra {
+  margin: 2rem auto;
+  max-width: 900px;
+  padding: 1.5rem;
+  text-align: center;
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.contacto {
+  margin: 2rem auto;
+  max-width: 600px;
+  text-align: center;
+}
+
+.site-footer {
+  margin-top: 2rem;
+  padding: 1rem;
+  text-align: center;
+  background: var(--accent);
+  color: white;
+}
+/* responsive */
+@media (max-width: 700px) {
+  .cards { flex-direction: column; }
+}
